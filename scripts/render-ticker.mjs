@@ -21,16 +21,21 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
-// Order follows projects.yml. Only projects with a decided logo appear.
+// Featured projects first (same order as projects.yml), then everything else
+// that has a logo. FTI is where I'm headed next.
 const ITEMS = [
+  { file: "diffuse", label: "Diffuse" },
+  { file: "hgb", label: "HGB Capital" },
+  { file: "ai-club", label: "AI Club OS" },
+  { file: "poc", label: "POC" },
   { file: "mece", label: "MECE & Co." },
   { file: "coffee", label: "Coffee" },
-  { file: "hgb", label: "HGB Capital" },
-  { file: "ai-club", label: "AI Club" },
-  { file: "poc", label: "POC" },
-  { file: "diffuse", label: "Diffuse" },
   { file: "rig", label: "Rig" },
   { file: "inform", label: "Inform-AI-tion" },
+  { file: "scraps", label: "Scraps" },
+  { file: "p-arb-k", label: "P-ARB-K" },
+  { file: "shifter", label: "Shifter" },
+  { file: "fti", label: "FTI Consulting" },
 ];
 
 const VIEW_W = 1280; // matches bryce.svg so the two line up at width="100%"

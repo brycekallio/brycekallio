@@ -19,9 +19,6 @@ const root = resolve(here, "..");
 const START = "<!-- PROJECTS:START -->";
 const END = "<!-- PROJECTS:END -->";
 
-/** Anything without public code says so plainly; everything else links its code. */
-const PRIVATE_LABEL = "Private";
-
 /**
  * Minimal YAML reader for the flat list-of-maps shape projects.yml uses.
  * Avoids a dependency (and an npm install step in CI) for a file this simple.
@@ -107,29 +104,33 @@ async function repoMeta(repo, token) {
   }
 }
 
-function renderTable(projects) {
-  const lines = ["| Project | What it is | Code |", "| --- | --- | --- |"];
+function renderLine(p) {
+  const publicRepoUrl =
+    p.access !== "personal" && p.repo && p.private === false
+      ? `https://github.com/${p.repo}`
+      : null;
+  // Title links only to the live thing; code gets its own link, and only when a
+  // stranger can actually open it.
+  const title = p.try ? `**[${p.name}](${p.try})**` : `**${p.name}**`;
+  const code = publicRepoUrl ? ` · [code](${publicRepoUrl})` : "";
+  return `- ${title} — ${p.sentence ?? ""}${code}`;
+}
 
-  for (const p of projects) {
-    const publicRepoUrl =
-      p.repo && p.private === false ? `https://github.com/${p.repo}` : null;
-
-    // Title links only to the live thing. The repo link lives in the Code column,
-    // so no URL ever appears twice on the profile.
-    const title = p.try ? `**[${p.name}](${p.try})**` : `**${p.name}**`;
-
-    // Either you can go read it, or you are told plainly that you cannot. A link
-    // is only offered when it actually opens for a stranger.
-    const code =
-      p.access === "personal"
-        ? PRIVATE_LABEL
-        : publicRepoUrl
-          ? `[code](${publicRepoUrl})`
-          : PRIVATE_LABEL;
-
-    lines.push(`| ${title} | ${p.sentence ?? ""} | ${code} |`);
+function renderProjects(projects) {
+  const featured = projects.filter((p) => p.featured === "true" || p.featured === true);
+  const rest = projects.filter((p) => !featured.includes(p));
+  const lines = featured.map(renderLine);
+  if (rest.length) {
+    lines.push(
+      "",
+      "<details>",
+      `<summary>More builds (${rest.length})</summary>`,
+      "",
+      ...rest.map(renderLine),
+      "",
+      "</details>",
+    );
   }
-
   return lines.join("\n");
 }
 
@@ -162,7 +163,7 @@ if (startIdx === -1 || endIdx === -1) {
 const next =
   readme.slice(0, startIdx + START.length) +
   "\n" +
-  renderTable(projects) +
+  renderProjects(projects) +
   "\n" +
   readme.slice(endIdx);
 

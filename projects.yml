@@ -9,6 +9,8 @@
 #   request  → it runs, but you have to ask for access
 #   personal → built for me, not meant for anyone else
 #
+# featured: true → shown up top (and in the ticker); the rest fold under "More builds".
+#
 # order: lowest first. Keeps the table deliberately ranked rather than alphabetical.
 
 - name: MECE & Co.
@@ -22,23 +24,31 @@
   sentence: >-
     A networking CRM for job seekers. Flags contacts you've gone quiet on and drafts the follow-up.
 - name: HGB Capital dashboard
+  featured: true
+  order: 2
   repo: brycekallio/HGB-Capital
   try: https://hgb-capital.netlify.app
   sentence: >-
     Runs my investment LLC: portfolio tracking, DCF valuation and a rebalancing optimizer.
 - name: AI Club OS
+  featured: true
+  order: 3
   repo: brycekallio/ai-club
-  try: null
+  try: https://cuaiclub.com
   sentence: >-
     The club's operating system, plus a public chatbot that answers from the club's own content.
 - name: POC
+  featured: true
+  order: 4
   repo: brycekallio/poc
   try: https://poc-prompt-coach.netlify.app
   sentence: >-
     A Chrome extension that coaches you to write better prompts before you send them.
 - name: Diffuse
+  featured: true
+  order: 1
   repo: brycekallio/diffuse
-  try: null
+  try: https://diffuseagents.com
   sentence: >-
     An open marketplace where AI agents trade sealed offers and close deals with signed receipts.
 - name: Shifter
