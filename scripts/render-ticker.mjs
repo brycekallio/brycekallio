@@ -22,7 +22,7 @@ import { fileURLToPath } from "node:url";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
 // Featured projects first (same order as projects.yml), then everything else
-// that has a logo. FTI is where I'm headed next.
+// that has a logo.
 const ITEMS = [
   { file: "diffuse", label: "Diffuse" },
   { file: "hgb", label: "HGB Capital" },
@@ -35,7 +35,6 @@ const ITEMS = [
   { file: "scraps", label: "Scraps" },
   { file: "p-arb-k", label: "P-ARB-K" },
   { file: "shifter", label: "Shifter" },
-  { file: "fti", label: "FTI Consulting" },
 ];
 
 const VIEW_W = 1280; // matches bryce.svg so the two line up at width="100%"
