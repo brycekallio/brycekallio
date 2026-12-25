@@ -27,14 +27,12 @@ const ITEMS = [
   { file: "diffuse", label: "Diffuse" },
   { file: "hgb", label: "HGB Capital" },
   { file: "ai-club", label: "AI Club OS" },
-  { file: "poc", label: "POC" },
-  { file: "mece", label: "MECE & Co." },
   { file: "coffee", label: "Coffee" },
+  { file: "mece", label: "MECE & Co." },
+  { file: "poc", label: "POC" },
   { file: "rig", label: "Rig" },
-  { file: "inform", label: "Inform-AI-tion" },
-  { file: "scraps", label: "Scraps" },
-  { file: "p-arb-k", label: "P-ARB-K" },
   { file: "shifter", label: "Shifter" },
+  { file: "inform", label: "Inform-AI-tion" },
 ];
 
 const VIEW_W = 1280; // matches bryce.svg so the two line up at width="100%"

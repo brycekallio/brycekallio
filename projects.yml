@@ -15,19 +15,21 @@
 
 - name: MECE & Co.
   repo: brycekallio/esac-ai
-  try: https://mece-co.netlify.app
+  try: null
   sentence: >-
     Case interview prep: timed drills and full cases with an AI interviewer.
 - name: Coffee
+  featured: true
+  order: 4
   repo: brycekallio/Coffee
-  try: https://coffee-app-network.netlify.app
+  try: null
   sentence: >-
     A networking CRM for job seekers. Flags contacts you've gone quiet on and drafts the follow-up.
 - name: HGB Capital dashboard
   featured: true
   order: 2
   repo: brycekallio/HGB-Capital
-  try: https://hgb-capital.netlify.app
+  try: null
   sentence: >-
     Runs my investment LLC: portfolio tracking, DCF valuation and a rebalancing optimizer.
 - name: AI Club OS
@@ -38,10 +40,8 @@
   sentence: >-
     The club's operating system, plus a public chatbot that answers from the club's own content.
 - name: POC
-  featured: true
-  order: 4
   repo: brycekallio/poc
-  try: https://poc-prompt-coach.netlify.app
+  try: null
   sentence: >-
     A Chrome extension that coaches you to write better prompts before you send them.
 - name: Diffuse
@@ -56,21 +56,6 @@
   try: null
   sentence: >-
     Turns a recording or link into a transcript on your Mac. Nothing goes to the cloud.
-- name: PYA
-  repo: brycekallio/pya
-  try: null
-  sentence: >-
-    Study-abroad trip planning for any city, with curated guides for five.
-- name: Scraps
-  repo: brycekallio/scraps
-  try: null
-  sentence: >-
-    Text it a link; it tells you if a new AI tool is worth your time.
-- name: P-ARB-K
-  repo: brycekallio/p-arb-k
-  try: null
-  sentence: >-
-    Spots price gaps between Polymarket and Kalshi.
 - name: Inform-AI-tion
   repo: brycekallio/inform-ai-tion
   try: null
@@ -78,6 +63,6 @@
     Turns AI podcast clips into social posts.
 - name: Rig
   repo: brycekallio/rig
-  try: https://rig-kit.netlify.app
+  try: null
   sentence: >-
     Describe a project, answer a short survey, get a Claude Code, Codex and Cursor starter kit in your repo.

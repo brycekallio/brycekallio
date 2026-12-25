@@ -4,7 +4,7 @@
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="ticker-dark.svg">
-  <img src="ticker-light.svg" alt="Diffuse, HGB Capital, AI Club OS, POC, MECE &amp; Co., Coffee, Rig, Inform-AI-tion, Scraps, P-ARB-K, Shifter" width="100%">
+  <img src="ticker-light.svg" alt="Diffuse, HGB Capital, AI Club OS, Coffee, MECE &amp; Co., POC, Rig, Shifter, Inform-AI-tion" width="100%">
 </picture>
 <br><br>
 
@@ -16,7 +16,8 @@ Finance major, Data Science minor at CU Boulder. I build tools that replace manu
 
 ## Experience
 
-- **President, [AI Club at CU Boulder](https://cuaiclub.com/)** · Led an 11-officer board; built AI Club OS to run the club.
+- **Incoming Data & Analytics Consultant** · Washington, DC · 2027
+- **Former President, [AI Club at CU Boulder](https://cuaiclub.com/)** · Led an 11-officer board; built AI Club OS to run the club.
 - **Data Analyst Intern, [Harrison Street Private Wealth](https://harrisonstpw.com/)** · Summer 2026
   - Replaced a 3-day monthly spreadsheet process with a daily ETL pipeline, adopted firm-wide.
   - Cut asset-analysis reports from hours to seconds with SQL and Excel VBA.
@@ -26,21 +27,18 @@ Finance major, Data Science minor at CU Boulder. I build tools that replace manu
 
 <!-- PROJECTS:START -->
 - **[Diffuse](https://diffuseagents.com)** — An open marketplace where AI agents trade sealed offers and close deals with signed receipts.
-- **[HGB Capital dashboard](https://hgb-capital.netlify.app)** — Runs my investment LLC: portfolio tracking, DCF valuation and a rebalancing optimizer.
+- **HGB Capital dashboard** — Runs my investment LLC: portfolio tracking, DCF valuation and a rebalancing optimizer.
 - **[AI Club OS](https://cuaiclub.com)** — The club's operating system, plus a public chatbot that answers from the club's own content.
-- **[POC](https://poc-prompt-coach.netlify.app)** — A Chrome extension that coaches you to write better prompts before you send them. · [code](https://github.com/brycekallio/poc)
+- **Coffee** — A networking CRM for job seekers. Flags contacts you've gone quiet on and drafts the follow-up. · [code](https://github.com/brycekallio/Coffee)
 
 <details>
-<summary>More builds (8)</summary>
+<summary>More builds (5)</summary>
 
-- **[MECE & Co.](https://mece-co.netlify.app)** — Case interview prep: timed drills and full cases with an AI interviewer.
-- **[Coffee](https://coffee-app-network.netlify.app)** — A networking CRM for job seekers. Flags contacts you've gone quiet on and drafts the follow-up. · [code](https://github.com/brycekallio/Coffee)
+- **MECE & Co.** — Case interview prep: timed drills and full cases with an AI interviewer.
+- **POC** — A Chrome extension that coaches you to write better prompts before you send them. · [code](https://github.com/brycekallio/poc)
 - **Shifter** — Turns a recording or link into a transcript on your Mac. Nothing goes to the cloud.
-- **PYA** — Study-abroad trip planning for any city, with curated guides for five.
-- **Scraps** — Text it a link; it tells you if a new AI tool is worth your time.
-- **P-ARB-K** — Spots price gaps between Polymarket and Kalshi.
 - **Inform-AI-tion** — Turns AI podcast clips into social posts.
-- **[Rig](https://rig-kit.netlify.app)** — Describe a project, answer a short survey, get a Claude Code, Codex and Cursor starter kit in your repo.
+- **Rig** — Describe a project, answer a short survey, get a Claude Code, Codex and Cursor starter kit in your repo.
 
 </details>
 <!-- PROJECTS:END -->
